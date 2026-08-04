@@ -87,6 +87,19 @@ const mockProjects = [
     presentation: null,
     private: null,
   },
+  {
+    id: 7,
+    name: "Predicting MLB Hit Outcomes using ML Techniques",
+    description:
+      "A machine learning project that predicts the outcome of MLB at-bats using pitch, player, and game features to model hit probability and outcome types.",
+    image: "/images/mlb-hit-prediction.png",
+    tags: ["Machine Learning", "Sports Analytics"],
+    github: null,
+    demo: null,
+    paper: "https://drive.google.com/file/d/1E8-C82lL3iHmKo4ri2j9jRXAVExmIboK/view?usp=sharing",
+    presentation: null,
+    private: null,
+  },
 ]
 
 // This would be replaced with actual GitHub API integration
