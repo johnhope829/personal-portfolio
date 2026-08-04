@@ -96,7 +96,7 @@ const mockProjects = [
     tags: ["Machine Learning", "Sports Analytics"],
     github: null,
     demo: null,
-    paper: "",
+    paper: "https://drive.google.com/file/d/1E8-C82lL3iHmKo4ri2j9jRXAVExmIboK/view?usp=sharing",
     presentation: null,
     private: null,
   },
