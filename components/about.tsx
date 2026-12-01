@@ -16,11 +16,12 @@ export default function About() {
           <div className="flex justify-center">
             <div className="relative h-80 w-80 overflow-hidden rounded-full border-4 border-primary/20">
               <Image
-                src="/images/profile.png"
-                alt="John Hope profile picture"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/me-M1MXQcgUCArmaNOTyS6hozm2xFaRgE.png"
+                alt="John Hope wearing a cap and holding shells over his eyes"
                 width={320}
                 height={320}
                 className="object-cover"
+                unoptimized
                 priority
               />
             </div>
